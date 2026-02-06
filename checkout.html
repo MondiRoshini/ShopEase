@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <a href="index.html" class="logo">ShopEase</a>
+            <nav>
+                <a href="index.html">Home</a>
+                <span class="cart-icon" onclick="window.location.href='cart.html'">
+                    <img src="cart.svg" alt="Cart">
+                    <span class="cart-badge" id="cart-count">0</span>
+                </span>
+            </nav>
+        </div>
+    </header> 
+    <main>
+        <form id="checkout-form">
+            <label>Name: <input type="text" name="name" required></label><br>
+            <label>Address: <input type="text" name="address" required></label><br>
+            <label>Email: <input type="email" name="email" required></label><br>
+            <button type="submit">Place Order</button>
+        </form>
+        <section id="order-summary">
+            <!-- Order summary will be rendered here -->
+        </section>
+    </main>
+    <footer>
+        &copy; 2024 ShopEase. All rights reserved. | <a href="#" style="color:#ff9900; text-decoration:underline;">Contact</a> | <a href="#" style="color:#ff9900; text-decoration:underline;">Privacy Policy</a>
+    </footer>
+    <script src="checkout.js"></script>
+</body>
+</html> 

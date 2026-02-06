@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopEase - Home</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <a href="index.html" class="logo">ShopEase</a>
+            <nav>
+                <a href="index.html">Home</a>
+                <span class="cart-icon" onclick="window.location.href='cart.html'">
+                    <img src="cart.svg" alt="Cart">
+                    <span class="cart-badge" id="cart-count">0</span>
+                </span>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <div id="filter-bar" style="display:flex;gap:1rem;align-items:center;justify-content:center;margin-bottom:1.5rem;flex-wrap:wrap;">
+            <label>Category:
+                <select id="filter-category">
+                    <option value="">All</option>
+                    <option value="Electronics">Electronics</option>
+                    <option value="Fashion">Fashion</option>
+                    <option value="Home">Home</option>
+                    <option value="Books">Books</option>
+                </select>
+            </label>
+            <label>Price:
+                <input type="number" id="filter-min-price" placeholder="Min" style="width:70px;"> -
+                <input type="number" id="filter-max-price" placeholder="Max" style="width:70px;">
+            </label>
+            <label>Rating:
+                <select id="filter-rating">
+                    <option value="">All</option>
+                    <option value="5">5★</option>
+                    <option value="4">4★ & up</option>
+                    <option value="3">3★ & up</option>
+                </select>
+            </label>
+            <button id="filter-clear" style="background:#ff9900;color:#fff;border:none;border-radius:16px;padding:0.4rem 1rem;cursor:pointer;">Clear</button>
+        </div>
+        <input type="text" id="searchBar" placeholder="Search products...">
+        <section id="product-list">
+            
+        </section>
+    </main>
+    <footer>
+        &copy; 2024 ShopEase. All rights reserved. | <a href="#" style="color:#ff9900; text-decoration:underline;">Contact</a> | <a href="#" style="color:#ff9900; text-decoration:underline;">Privacy Policy</a>
+    </footer>
+    <script src="products.js"></script>
+    <script src="main.js"></script>
+</body>
+</html> 
